@@ -1,0 +1,83 @@
+[
+    {
+    "Id":"1",
+    "Name" : "Hamna",
+    "Batch":"202509B2",
+    "Age": 17,
+    "email": "h@gmail.com",
+    "image": "person.avif"
+},
+ {
+    "Id":"2",
+    "Name" : "Hira",
+    "Batch":"202509B2",
+    "Age": 17,
+    "email": "h@gmail.com",
+     "image": "person.avif"
+},
+{
+    "Id":"3",
+    "Name" : "Faezah",
+    "Batch":"202509B2",
+    "Age": 20,
+    "email": "f@gmail.com",
+     "image": "person.avif"
+},
+{
+    "Id":"4",
+    "Name" : "Ameema",
+    "Batch":"202509B2",
+    "Age": 17,
+    "email": "a@gmail.com",
+     "image": "person.avif"
+},
+{
+    "Id":"5",
+    "Name" : "Bushra",
+    "Batch":"202509B2",
+    "Age": 14,
+    "email": "b@gmail.com",
+     "image": "person.avif"
+},
+{
+    "Id":"6",
+    "Name" : "Wareesha",
+    "Batch":"202509B2",
+    "Age": 17,
+    "email": "w@gmail.com",
+     "image": "person.avif"
+},
+{
+    "Id":"7",
+    "Name" : "Abeeha",
+    "Batch":"202509B2",
+    "Age": 17,
+    "email": "a@gmail.com",
+     "image": "person.avif"
+},
+{
+    "Id":"8",
+    "Name" : "Sania",
+    "Batch":"202509B2",
+    "Age": 17,
+    "email": "s@gmail.com",
+     "image": "person.avif"
+},
+{
+    "Id":"9",
+    "Name" : "Momal",
+    "Batch":"202509B2",
+    "Age": 18,
+    "email": "m@gmail.com",
+     "image": "person.avif"
+},
+{
+    "Id":"10",
+    "Name" : "Ayat",
+    "Batch":"202509B2",
+    "Age": 15,
+    "email": "a@gmail.com",
+     "image": "person.avif"
+}
+
+]
